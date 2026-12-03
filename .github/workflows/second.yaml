@@ -1,0 +1,16 @@
+name: Second_CI
+
+on: 
+  push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: say Hello
+        run: echo "Heloo from the second workflow"
+
+
+
+
