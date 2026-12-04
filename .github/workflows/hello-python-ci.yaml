@@ -28,7 +28,7 @@ jobs:
 
             - name: Run Smoke Test
               working-directory: docker/app1-hello/python
-              run: pythin -m py_compile main.py
+              run: python -m py_compile main.py
 
     docker-build-push:
            runs-on: ubuntu-latest
