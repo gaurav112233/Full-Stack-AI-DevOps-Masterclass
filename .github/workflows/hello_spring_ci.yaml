@@ -39,7 +39,7 @@ jobs:
               uses: actions/setup-java@v5
               with:
                   distribution: 'temurin'
-                  java-version: '21'
+                  java-version: '17'
 
 
             - name: Build JAR for Docker
@@ -60,5 +60,5 @@ jobs:
                   tags: |
                      ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:latest
                      ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:${{github.sha}}
-                     ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:${{github.ref}}
+                     ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:${{github.ref_name}}
 
