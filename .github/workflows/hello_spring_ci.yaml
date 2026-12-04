@@ -1,7 +1,9 @@
 name: Hello Spring boot app to Docker
 
 on:
+    workflow_dispatch:
     push:
+        paths: docker/app1-hello/springboot/hello-spring
 
 jobs:
     build-test:
@@ -59,6 +61,6 @@ jobs:
                   push: true
                   tags: |
                      ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:latest
-                     ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:${{github.sha}}
-                     ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:${{github.ref_name}}
+                    #  ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:${{github.sha}}
+                    #  ${{secrets.DOCKERHUB_USERNAME}}/hello-spring:${{github.ref_name}}
 
