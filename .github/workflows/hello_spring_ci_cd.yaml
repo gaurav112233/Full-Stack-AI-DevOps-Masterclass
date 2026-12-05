@@ -97,6 +97,6 @@ jobs:
               run: kubectl get nodes
 
             - name: Deploy to AWS (Kubernetes)
-              run: kubectl apply -f k8s/aws/app1-helllo
+              run: kubectl apply -f k8s/aws/app1-hello
 
 
