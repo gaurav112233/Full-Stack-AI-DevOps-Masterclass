@@ -79,6 +79,10 @@ jobs:
                   aws-secret-access-key: ${{secrets.AWS_SECRET_ACCESS_KEY}}
                   aws-region: ${{vars.AWS_REGION}}
 
+            - name: Verify AWS Credentials
+              run: |
+                  aws sts get-caller-identity      
+
             - name: setup kubectl
               uses: azure/setup-kubectl@v4      
 
