@@ -1,7 +1,7 @@
 name: Hellp Python APP to Docker
 
 on:
-    push:
+    # push:
 
     workflow_dispatch:
 
